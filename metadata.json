@@ -1,0 +1,6 @@
+{
+  "name": "ReZI",
+  "description": "ReZI is a curated preloved fashion and lifestyle online shopping app to discover, wishlist, buy, and sell secondhand items.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

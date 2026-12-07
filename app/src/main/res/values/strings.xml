@@ -1,0 +1,23 @@
+<resources>
+    <string name="app_name">ReZI</string>
+    <string name="brand_tagline">Curated Preloved Archive</string>
+    <string name="nav_discover">Discover</string>
+    <string name="nav_saved">Saved</string>
+    <string name="nav_sell">Sell</string>
+    <string name="nav_bag">Bag</string>
+    <string name="nav_closet">Closet</string>
+    <string name="search_placeholder">Search coats, denim, leather bags…</string>
+    <string name="hero_kicker">AUTUMN ARCHIVE DROP</string>
+    <string name="hero_title">Second-life style, authenticated.</string>
+    <string name="hero_subtitle">Up to 65% off curated preloved wardrobe pieces</string>
+    <string name="empty_saved_title">Your wishlist is waiting</string>
+    <string name="empty_saved_body">Tap the heart on any preloved treasure to save it before someone else claims it.</string>
+    <string name="empty_bag_title">Your ReZI bag is empty</string>
+    <string name="empty_bag_body">Explore authenticated secondhand finds and give great pieces a second chapter.</string>
+    <string name="cd_back">Navigate back</string>
+    <string name="cd_wishlist">Toggle wishlist</string>
+    <string name="cd_bag">Open shopping bag</string>
+    <string name="cd_product_image">Product photograph</string>
+    <string name="cd_hero_banner">Curated preloved fashion flat-lay banner</string>
+    <string name="cd_pick_photo">Pick listing photo</string>
+</resources>
